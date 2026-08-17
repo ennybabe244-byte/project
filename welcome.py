@@ -1,0 +1,2 @@
+name = "eniola"
+print (name)
